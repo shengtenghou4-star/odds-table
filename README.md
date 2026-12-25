@@ -1,5 +1,7 @@
 # 概率牌室 · Odds Table
 
+[Hugging Face · Live practice](https://huggingface.co/spaces/shengtenghou4/odds-table)
+
 [在线试用 / Try it](https://shengtenghou4-star.github.io/odds-table/) · [离线下载 / Download](https://github.com/shengtenghou4-star/odds-table/releases/download/v1.0.0-rc.2/odds-table.html) · [反馈 / Issues](https://github.com/shengtenghou4-star/odds-table/issues)
 
 **连续抛硬币，全是正面的概率有多小？**
